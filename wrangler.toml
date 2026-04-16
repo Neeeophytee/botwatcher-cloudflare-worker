@@ -1,0 +1,13 @@
+name = "botwatcher-proxy"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# Plain-text variable — safe to commit.
+# Change this to your actual domain.
+[vars]
+BOTWATCHER_DOMAIN = "your-domain.com"
+
+# BOTWATCHER_API_KEY must be stored as an encrypted Secret, never here.
+# Set it with:
+#   wrangler secret put BOTWATCHER_API_KEY
+# Or via Cloudflare Dashboard → Worker → Settings → Variables & Secrets.
